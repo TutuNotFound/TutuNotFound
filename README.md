@@ -16,4 +16,3 @@ $\color{#d91111}{\textsf{You still hate me.}}$
 <img width="732" height="118" alt="d20ceca3398be6c76b0701f100a76cce" src="https://github.com/user-attachments/assets/e3686ed2-6d7a-4779-90dc-6f315e661b7d" />
 
 
-<img width="736" height="736" alt="f944bf33dbeff144aafd1c52af10b115" src="https://github.com/user-attachments/assets/47b36f59-801e-447d-9485-292b6d45a47f" />
