@@ -6,9 +6,9 @@
 
 $\color{#6db911}{\textsf{TUTU}}$
 
-$\color{#6db911}{\textsf{CONAN}}$
+$\color{#6db911}{\textsf{17 YEARS OLD}}$
 
-$\color{#6db911}{\textsf{SAM}}$
+$\color{#6db911}{\textsf{AUTISTIC}}$
 
 </div>
 
