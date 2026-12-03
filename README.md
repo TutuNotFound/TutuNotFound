@@ -5,11 +5,11 @@
 
 <div align="center">
 
-$\color{#6db911}{\textsf{Wow.. Wouldn't you miss me if I kms?}}$
+$\color{#6db911}{\textsf{TUTU}}$
 
-$\color{#6db911}{\textsf{I don't think you would miss me.}}$
+$\color{#6db911}{\textsf{CONAN}}$
 
-$\color{#6db911}{\textsf{You still hate me.}}$
+$\color{#6db911}{\textsf{SAM}}$
 
 </div>
 
