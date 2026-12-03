@@ -13,7 +13,3 @@ $\color{#6db911}{\textsf{AUTISTIC}}$
 </div>
 
 <img width="4193" height="1051" alt="Untitled8_20261203001108" src="https://github.com/user-attachments/assets/cd931635-499f-4056-9ad9-ba136217379b" />
-
-<img width="855" height="597" alt="Screenshot_20261202_185922_Chrome" src="https://github.com/user-attachments/assets/1677d45e-0a60-4198-b11c-6c4a91021bae" />
-
-i am gonna change it ok it was a vent and forgot to even change it
