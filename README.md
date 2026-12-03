@@ -1,4 +1,4 @@
-1q<img width="4193" height="2000" alt="Untitled8_20261203000555" src="https://github.com/user-attachments/assets/107b4e75-1e7f-4b06-8258-939509b80a9e" />
+<img width="4193" height="2000" alt="Untitled8_20261203000555" src="https://github.com/user-attachments/assets/107b4e75-1e7f-4b06-8258-939509b80a9e" />
 
 
 <img width="1693" height="2000" alt="Untitled7_20261202235925" src="https://github.com/user-attachments/assets/4f74718d-522e-477a-9806-ce3ea32d0b65" />
