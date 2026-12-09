@@ -8,7 +8,7 @@ $\color{#6db911}{\textsf{TUTU / CONAN / SAM}}$
 
 $\color{#6db911}{\textsf{17 Y/O / 🌈♾️}}$
 
-$\color{#6db911}{\textsf{MITSKI'S #0.1 LISTENER}}$
+$\color{#6db911}{\textsf{MITSKI'S N'1 LISTENER}}$
 
 </div>
 
