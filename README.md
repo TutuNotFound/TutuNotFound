@@ -4,11 +4,11 @@
 
 <div align="center">
 
-$\color{#6db911}{\textsf{TUTU}}$
+$\color{#6db911}{\textsf{*TUTU / CONAN / SAM*}}$
 
-$\color{#6db911}{\textsf{17 YEARS OLD}}$
+$\color{#6db911}{\textsf{*17 Y/O / 🌈♾️*}}$
 
-$\color{#6db911}{\textsf{AUTISTIC}}$
+$\color{#6db911}{\textsf{*ALWAYS INTERACT WITH CAUTION*}}$
 
 </div>
 
