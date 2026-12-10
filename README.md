@@ -8,7 +8,7 @@ $\color{#aa41b0}{\textsf{TUTU / CONAN / SAM}}$
 
 $\color{#aa41b0}{\textsf{17 Y/O / 🌈♾️}}$
 
-$\color{#aa41b0}{\textsf{HSJSHKDSF IDK SHAT TO PUT HERR}}$
+$\color{#aa41b0}{\textsf{I FUCKING LOVE YOU BUT HATE YOU AT THE SAME TIME}}$
 
 </div>
 
