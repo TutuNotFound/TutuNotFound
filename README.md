@@ -4,11 +4,11 @@
 
 <div align="center">
 
-$\color{#6db911}{\textsf{TUTU / CONAN / SAM}}$
+$\color{#7645d9}{\textsf{TUTU / CONAN / SAM}}$
 
-$\color{#6db911}{\textsf{17 Y/O / 🌈♾️}}$
+$\color{#7645d9}{\textsf{17 Y/O / 🌈♾️}}$
 
-$\color{#6db911}{\textsf{MITSKI FAN / LISTENER}}$
+$\color{#7645d9}{\textsf{MITSKI FAN / LISTENER}}$
 
 </div>
 
