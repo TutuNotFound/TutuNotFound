@@ -4,9 +4,9 @@
 
 <div align="center">
 
-$\color{#aa41b0}{\textsf{TUTU / CONAN / SAM}}$
+$\color{#aa41b0}{\textsf{TUTU / C0NAN / SAM}}$
 
-$\color{#aa41b0}{\textsf{17 Y/O / 🌈♾️}}$
+$\color{#aa41b0}{\textsf{17 Y/0 / 🌈♾️}}$
 
 $\color{#aa41b0}{\textsf{G0D IS MAKING FUN 0F ME !!}}$
 
