@@ -13,3 +13,6 @@ $\color{#aa41b0}{\textsf{G0D IS MAKING FUN 0F ME !!}}$
 </div>
 
 <img width="4193" height="1111" alt="Untitled8_0000-03-31_20261210170025" src="https://github.com/user-attachments/assets/3957b362-e29a-4333-aeae-541d032b7dd6" />
+
+<img width="1080" height="2108" alt="Screenshot_20261210_192833_Pinterest" src="https://github.com/user-attachments/assets/7738bdab-2123-4cf3-ab2d-ee9d392b82d1" />
+rei fuck u
