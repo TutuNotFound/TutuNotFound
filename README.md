@@ -1,6 +1,6 @@
 <img width="4193" height="706" alt="Untitled8_0000-02-32_20261218214900" src="https://github.com/user-attachments/assets/24089162-2d8c-44bc-ba55-552fba32c713" />
 
-<img width="1693" height="2000" alt="Untitled7_20261210165814" src="https://github.com/user-attachments/assets/4014f90a-1644-467a-9dad-aee68cce3feb" />
+<img width="1127" height="2000" alt="Untitled10_20261218215308" src="https://github.com/user-attachments/assets/999fe31d-55e8-4a31-81e4-9c8a27a01340" />
 
 <div align="center">
 
