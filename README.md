@@ -4,15 +4,13 @@
 
 <div align="center">
 
-$\color{#cd550e}{\textsf{TUTU / C0NAN / SAM / KOKO}}$
+$\color{#e53a09}{\textsf{TUTU / C0NAN / SAM / KOKO}}$
 
-$\color{#cd550e}{\textsf{17 Y/0 / 🌈♾️}}$
+$\color{#e53a09}{\textsf{17 Y/0 / 🌈♾️}}$
 
-$\color{#cd550e}{\textsf{FEAR THE GARDEN ♡♡}}$
+$\color{#e53a09}{\textsf{FEAR THE GARDEN ♡♡}}$
 
 </div>
 
 <img width="4193" height="706" alt="Untitled8_0000-02-32_20261218214905" src="https://github.com/user-attachments/assets/340d3044-26de-4219-bd4f-0c98e5e9df0c" />
 
-<img width="1080" height="2108" alt="Screenshot_20261210_192833_Pinterest" src="https://github.com/user-attachments/assets/7738bdab-2123-4cf3-ab2d-ee9d392b82d1" />
-rei fuck u
