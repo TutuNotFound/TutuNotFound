@@ -4,11 +4,11 @@
 
 <div align="center">
 
-$\color{#aa41b0}{\textsf{TUTU / C0NAN / SAM}}$
+$\color{cd550e}{\textsf{TUTU / C0NAN / SAM / KOKO}}$
 
-$\color{#aa41b0}{\textsf{17 Y/0 / 🌈♾️}}$
+$\color{cd550e}{\textsf{17 Y/0 / 🌈♾️}}$
 
-$\color{#aa41b0}{\textsf{G0D IS MAKING FUN 0F ME !!}}$
+$\color{cd550e}{\textsf{FEAR THE GARDEN ♡♡}}$
 
 </div>
 
