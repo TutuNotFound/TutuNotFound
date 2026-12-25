@@ -8,7 +8,7 @@ $\color{#48E5E7}{\textsf{TUTU / C0NAN / SAM / KOKO}}$
 
 $\color{#48E5E7}{\textsf{17 Y/0 / 🌈♾️}}$
 
-$\color{#48E5E7}{\textsf{A Day Out With You}}$
+$\color{#48E5E7}{\textsf{Love Me , Love Me Not}}$
 
 </div>
 
