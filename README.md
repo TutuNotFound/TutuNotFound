@@ -12,5 +12,4 @@ $\color{#e53a09}{\textsf{FEAR THE GARDEN ♡♡}}$
 
 </div>
 
-<img width="4193" height="706" alt="Untitled8_0000-02-32_20261218214905" src="https://github.com/user-attachments/assets/340d3044-26de-4219-bd4f-0c98e5e9df0c" />
-
+<img width="4193" height="1111" alt="Untitled8_0000-03-31_20261225004201" src="https://github.com/user-attachments/assets/ef7627f8-96c0-44f4-9b65-92d9d3ac3816" />
